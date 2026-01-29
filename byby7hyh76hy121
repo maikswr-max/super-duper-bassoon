@@ -1,0 +1,26 @@
+<html>
+    <body>
+        <script>
+            window.location = "https://docs.pwabuilder.com/#/builder/android?id=publish";
+        </script>
+    </body>
+</html>
+
+Keep this file and signing.keystore in a safe place. You'll need these files if you want to upload future versions of your PWA to the Google Play Store.
+
+Key store file: signing.keystore
+Key store password: nc8hyZKeS86f
+Key alias: my-key-alias
+Key password: nc8hyZKeS86f
+Signer's full name: GitHub Admin
+Signer's organization: GitHub
+Signer's organizational unit: Engineering
+Signer's country code: US
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.github.twa",
+        "sha256_cert_fingerprints": ["7A:A6:90:27:81:23:9B:18:FD:C7:EB:D3:F3:0E:8E:4F:A0:D6:E0:70:FE:D7:C0:BB:F9:4F:D8:8D:CB:EE:F7:1D"]
+      }
+    }]
